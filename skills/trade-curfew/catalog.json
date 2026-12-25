@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "slug": "trade-curfew",
+  "provider": "Preflight",
+  "providerUrl": "https://github.com/nguyenhuuthang1206-byte/bankr-preflight",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "trade-curfew.txt",
+    "language": "text",
+    "code": "You: swap 200 USDC to ETH on Base\nAgent: (runs trade-curfew, $0.01)\n       STOP. US CPI at 12:30 UTC. Try again after 13:15 UTC.\n       I have not placed the swap. Want me to check again at 13:15?"
+  },
+  "setup": [
+    "Install: `install the trade-curfew skill from https://github.com/nguyenhuuthang1206-byte/bankr-preflight/tree/main/skills/trade-curfew`",
+    "Keep a little USDC on Base in the wallet: each check costs $0.01",
+    "Ask for any trade. The check runs first"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "slug": "stablecoin-exit-check",
+  "provider": "Preflight",
+  "providerUrl": "https://github.com/nguyenhuuthang1206-byte/bankr-preflight",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "stablecoin-exit-check.txt",
+    "language": "text",
+    "code": "You: send 5,000 USDC on Base to 0x4f...c1\nAgent: (runs stablecoin-exit-check, $0.02)\n       GO. USDC on Base is not paused, no recent upgrade, supply steady. The recipient is not blacklisted.\n       Send 5,000 USDC to 0x4f...c1?"
+  },
+  "setup": [
+    "Install: `install the stablecoin-exit-check skill from https://github.com/nguyenhuuthang1206-byte/bankr-preflight/tree/main/skills/stablecoin-exit-check`",
+    "Keep a little USDC on Base in the wallet: each check costs $0.02",
+    "Ask to send or bridge USDC or EURC"
+  ]
+}

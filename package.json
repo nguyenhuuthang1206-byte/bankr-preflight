@@ -1,0 +1,18 @@
+{
+  "name": "bankr-preflight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Three Bankr skills that check before a wallet trades, pays a stranger over x402, or moves USDC.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Thang Nguyen",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sync": "node tools/sync.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node tools/demo.mjs",
+    "demo:paid": "node skills/trade-curfew/scripts/check.mjs --fresh",
+    "demo:wallet": "node tools/wallet-demo.mjs"
+  },
+  "dependencies": { "@x402/core": "2.35.0", "@x402/evm": "2.35.0", "viem": "2.58.15" }
+}

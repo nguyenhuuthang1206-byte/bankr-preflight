@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "slug": "x402-seller-check",
+  "provider": "Preflight",
+  "providerUrl": "https://github.com/nguyenhuuthang1206-byte/bankr-preflight",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "x402-seller-check.txt",
+    "language": "text",
+    "code": "You: call https://api.example.com/signal, I plan to use about $2 of it\nAgent: (reads the terms, then runs x402-seller-check, $0.05)\n       ASK. First seen only 3 days ago.\n       The seller answers x402 correctly but has almost no record. Pay it anyway?"
+  },
+  "setup": [
+    "Install: `install the x402-seller-check skill from https://github.com/nguyenhuuthang1206-byte/bankr-preflight/tree/main/skills/x402-seller-check`",
+    "Keep a little USDC on Base in the wallet: each check costs $0.05",
+    "Give the agent an x402 URL and how much you plan to spend there"
+  ]
+}
